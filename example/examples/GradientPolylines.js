@@ -4,7 +4,7 @@ import {
   Dimensions,
 } from 'react-native';
 
-import MapView, { Polyline, ProviderPropType } from 'react-native-maps';
+import MapView, { Polyline } from 'react-native-maps';
 
 const { width, height } = Dimensions.get('window');
 
@@ -63,10 +63,6 @@ class GradientPolylines extends React.Component {
     );
   }
 }
-
-GradientPolylines.propTypes = {
-  provider: ProviderPropType,
-};
 
 const styles = StyleSheet.create({
   container: {

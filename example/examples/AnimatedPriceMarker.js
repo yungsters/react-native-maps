@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 
 import {
   StyleSheet,
@@ -45,12 +44,6 @@ class AnimatedPriceMarker extends React.Component {
     );
   }
 }
-
-AnimatedPriceMarker.propTypes = {
-  amount: PropTypes.number.isRequired,
-  selected: PropTypes.object.isRequired,
-  style: PropTypes.any,
-};
 
 const styles = StyleSheet.create({
   container: {

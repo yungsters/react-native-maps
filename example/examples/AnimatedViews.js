@@ -7,7 +7,6 @@ import {
 } from 'react-native';
 
 import {
-  ProviderPropType,
   Animated as AnimatedMap,
   AnimatedRegion,
   Marker,
@@ -390,10 +389,6 @@ class AnimatedViews extends React.Component {
     );
   }
 }
-
-AnimatedViews.propTypes = {
-  provider: ProviderPropType,
-};
 
 const styles = StyleSheet.create({
   container: {

@@ -8,7 +8,7 @@ import {
   Platform,
 } from 'react-native';
 
-import MapView, { ProviderPropType, Marker, AnimatedRegion } from 'react-native-maps';
+import MapView, { Marker, AnimatedRegion } from 'react-native-maps';
 
 const screen = Dimensions.get('window');
 
@@ -76,10 +76,6 @@ class AnimatedMarkers extends React.Component {
     );
   }
 }
-
-AnimatedMarkers.propTypes = {
-  provider: ProviderPropType,
-};
 
 const styles = StyleSheet.create({
   container: {

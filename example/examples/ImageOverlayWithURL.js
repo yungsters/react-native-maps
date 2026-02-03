@@ -25,10 +25,6 @@ const IMAGE_URL2 = 'https://maps.gsi.go.jp/xyz/std/17/116423/51615.png';
 
 export default class ImageOverlayWithURL extends Component {
 
-  static propTypes = {
-    provider: MapView.ProviderPropType,
-  };
-
   constructor(props) {
     super(props);
 

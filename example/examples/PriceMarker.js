@@ -1,16 +1,10 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 
 import {
   StyleSheet,
   View,
   Text,
 } from 'react-native';
-
-const propTypes = {
-  amount: PropTypes.number.isRequired,
-  fontSize: PropTypes.number,
-};
 
 const defaultProps = {
   fontSize: 13,
@@ -32,7 +26,6 @@ class PriceMarker extends React.Component {
   }
 }
 
-PriceMarker.propTypes = propTypes;
 PriceMarker.defaultProps = defaultProps;
 
 const styles = StyleSheet.create({

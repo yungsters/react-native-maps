@@ -1,7 +1,6 @@
 /* eslint-disable */
 
 import React from 'react';
-import PropTypes from 'prop-types';
 
 import {
   View,
@@ -9,46 +8,7 @@ import {
   PanResponder,
 } from 'react-native';
 
-const ModePropType = PropTypes.oneOf(['decay', 'snap', 'spring-origin']);
-const OvershootPropType = PropTypes.oneOf(['spring', 'clamp']);
-const AnimatedPropType = PropTypes.any;
-
 class PanController extends React.Component{
-
-  static propTypes = {
-      // Component Config
-    lockDirection: PropTypes.bool,
-    horizontal: PropTypes.bool,
-    vertical: PropTypes.bool,
-    overshootX: OvershootPropType,
-    overshootY: OvershootPropType,
-    xBounds: PropTypes.arrayOf(PropTypes.number),
-    yBounds: PropTypes.arrayOf(PropTypes.number),
-    xMode: ModePropType,
-    yMode: ModePropType,
-    snapSpacingX: PropTypes.number, // TODO: also allow an array of values?
-    snapSpacingY: PropTypes.number,
-
-      // Animated Values
-    panX: AnimatedPropType,
-    panY: AnimatedPropType,
-
-      // Animation Config
-    overshootSpringConfig: PropTypes.any,
-    momentumDecayConfig: PropTypes.any,
-    springOriginConfig: PropTypes.any,
-    directionLockDistance: PropTypes.number,
-    overshootReductionFactor: PropTypes.number,
-
-      // Events
-    onOvershoot: PropTypes.func,
-    onDirectionChange: PropTypes.func,
-    onReleaseX: PropTypes.func,
-    onReleaseY: PropTypes.func,
-    onRelease: PropTypes.func,
-
-      //...PanResponderPropTypes,
-  }
 
     // getInitialState() {
     //     //TODO:

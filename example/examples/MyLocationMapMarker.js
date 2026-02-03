@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 
 import {
   StyleSheet,
@@ -15,23 +14,6 @@ const GEOLOCATION_OPTIONS = { enableHighAccuracy: true, timeout: 20000, maximumA
 const ANCHOR = { x: 0.5, y: 0.5 };
 
 const colorOfmyLocationMapMarker = 'blue';
-
-const propTypes = {
-  ...Marker.propTypes,
-  // override this prop to make it optional
-  coordinate: PropTypes.shape({
-    latitude: PropTypes.number.isRequired,
-    longitude: PropTypes.number.isRequired,
-  }),
-  children: PropTypes.node,
-  geolocationOptions: PropTypes.shape({
-    enableHighAccuracy: PropTypes.bool,
-    timeout: PropTypes.number,
-    maximumAge: PropTypes.number,
-  }),
-  heading: PropTypes.number,
-  enableHack: PropTypes.bool,
-};
 
 const defaultProps = {
   enableHack: false,
@@ -177,5 +159,4 @@ const styles = StyleSheet.create({
   },
 });
 
-MyLocationMapMarker.propTypes = propTypes;
 MyLocationMapMarker.defaultProps = defaultProps;

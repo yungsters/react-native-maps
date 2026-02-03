@@ -6,7 +6,7 @@ import {
   Dimensions,
 } from 'react-native';
 
-import MapView, { Callout, Marker, ProviderPropType } from 'react-native-maps';
+import MapView, { Callout, Marker } from 'react-native-maps';
 
 const { width, height } = Dimensions.get('window');
 
@@ -67,10 +67,6 @@ class OnPoiClick extends React.Component {
     );
   }
 }
-
-OnPoiClick.propTypes = {
-  provider: ProviderPropType,
-};
 
 const styles = StyleSheet.create({
   container: {

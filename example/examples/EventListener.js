@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 
 import {
   StyleSheet,
@@ -9,7 +8,7 @@ import {
   ScrollView,
 } from 'react-native';
 // eslint-disable-next-line max-len
-import MapView, { PROVIDER_GOOGLE, Marker, ProviderPropType, Polygon, Polyline, Callout } from 'react-native-maps';
+import MapView, { PROVIDER_GOOGLE, Marker, Polygon, Polyline, Callout } from 'react-native-maps';
 import PriceMarker from './PriceMarker';
 
 const { width, height } = Dimensions.get('window');
@@ -36,10 +35,6 @@ class Event extends React.Component {
     );
   }
 }
-
-Event.propTypes = {
-  event: PropTypes.object,
-};
 
 
 // eslint-disable-next-line react/no-multi-comp
@@ -179,10 +174,6 @@ class EventListener extends React.Component {
     );
   }
 }
-
-EventListener.propTypes = {
-  provider: ProviderPropType,
-};
 
 const styles = StyleSheet.create({
   callout: {

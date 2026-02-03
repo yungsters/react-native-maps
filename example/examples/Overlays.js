@@ -6,7 +6,7 @@ import {
   Dimensions,
 } from 'react-native';
 
-import MapView, { Circle, Polygon, Polyline, ProviderPropType } from 'react-native-maps';
+import MapView, { Circle, Polygon, Polyline } from 'react-native-maps';
 
 const { width, height } = Dimensions.get('window');
 
@@ -109,10 +109,6 @@ class Overlays extends React.Component {
     );
   }
 }
-
-Overlays.propTypes = {
-  provider: ProviderPropType,
-};
 
 const styles = StyleSheet.create({
   container: {

@@ -57,10 +57,6 @@ class MapKml extends React.Component {
   }
 }
 
-MapKml.propTypes = {
-  provider: MapView.ProviderPropType,
-};
-
 const styles = StyleSheet.create({
   container: {
     justifyContent: 'flex-end',

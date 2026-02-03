@@ -1,4 +1,4 @@
-import MapView, { Animated, MAP_TYPES, ProviderPropType } from './lib/components/MapView';
+import MapView, { Animated, MAP_TYPES } from './lib/components/MapView';
 import Marker from './lib/components/MapMarker.js';
 import Overlay from './lib/components/MapOverlay.js';
 
@@ -11,7 +11,7 @@ import { default as Callout } from './lib/components/MapCallout.js';
 import { default as AnimatedRegion } from './lib/components/AnimatedRegion.js';
 
 export { Marker, Overlay, Polyline, Polygon, Circle, UrlTile, LocalTile, Callout, AnimatedRegion };
-export { Animated, MAP_TYPES, ProviderPropType };
+export { Animated, MAP_TYPES };
 
 export const PROVIDER_GOOGLE = MapView.PROVIDER_GOOGLE;
 export const PROVIDER_DEFAULT = MapView.PROVIDER_DEFAULT;

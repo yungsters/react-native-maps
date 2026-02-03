@@ -7,7 +7,7 @@ import {
   Alert,
 } from 'react-native';
 
-import MapView, { ProviderPropType } from 'react-native-maps';
+import MapView from 'react-native-maps';
 
 const LATITUDE = 37.78825;
 const LONGITUDE = -122.4324;
@@ -89,10 +89,6 @@ class CameraControl extends React.Component {
     );
   }
 }
-
-CameraControl.propTypes = {
-  provider: ProviderPropType,
-};
 
 
 const styles = StyleSheet.create({

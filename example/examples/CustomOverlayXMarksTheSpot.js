@@ -1,5 +1,4 @@
 import React from 'react';
-import PropTypes from 'prop-types';
 
 import { View } from 'react-native';
 import { Polygon, Polyline, Marker } from 'react-native-maps';
@@ -26,11 +25,5 @@ class XMarksTheSpot extends React.Component {
     );
   }
 }
-
-XMarksTheSpot.propTypes = {
-  coordinates: PropTypes.array,
-  center: PropTypes.object,
-  zIndex: PropTypes.number,
-};
 
 export default XMarksTheSpot;

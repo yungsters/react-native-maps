@@ -10,7 +10,6 @@ import MapView, {
   MAP_TYPES,
   PROVIDER_DEFAULT,
   LocalTile,
-  ProviderPropType,
 } from 'react-native-maps';
 
 const { width, height } = Dimensions.get('window');
@@ -66,10 +65,6 @@ class CustomTiles extends React.Component {
     );
   }
 }
-
-CustomTiles.propTypes = {
-  provider: ProviderPropType,
-};
 
 const styles = StyleSheet.create({
   container: {

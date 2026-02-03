@@ -6,7 +6,7 @@ import {
   Dimensions,
   TouchableOpacity,
 } from 'react-native';
-import MapView, { Marker, Callout, ProviderPropType } from 'react-native-maps';
+import MapView, { Marker, Callout } from 'react-native-maps';
 import CustomCallout from './CustomCallout';
 
 const { width, height } = Dimensions.get('window');
@@ -114,10 +114,6 @@ class Callouts extends React.Component {
     );
   }
 }
-
-Callouts.propTypes = {
-  provider: ProviderPropType,
-};
 
 const styles = StyleSheet.create({
   customView: {

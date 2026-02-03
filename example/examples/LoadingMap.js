@@ -6,7 +6,7 @@ import {
   StyleSheet,
 } from 'react-native';
 
-import MapView, { Marker, Callout, ProviderPropType } from 'react-native-maps';
+import MapView, { Marker, Callout } from 'react-native-maps';
 import flagImg from './assets/flag-blue.png';
 
 const { width, height } = Dimensions.get('window');
@@ -77,10 +77,6 @@ class LoadingMap extends React.Component {
     );
   }
 }
-
-LoadingMap.propTypes = {
-  provider: ProviderPropType,
-};
 
 const styles = StyleSheet.create({
   container: {

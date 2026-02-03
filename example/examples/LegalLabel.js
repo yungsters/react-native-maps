@@ -8,15 +8,11 @@ import {
   TouchableOpacity,
 } from 'react-native';
 
-import MapView, { Marker, ProviderPropType } from 'react-native-maps';
+import MapView, { Marker } from 'react-native-maps';
 
 const screen = Dimensions.get('window');
 
 class LegalLabel extends React.Component {
-  static propTypes = {
-    provider: ProviderPropType,
-  }
-
   state = {
     _legalLabelPositionY: new Animated.Value(10),
     legalLabelPositionY: 10,

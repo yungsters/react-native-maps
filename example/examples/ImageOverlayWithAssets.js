@@ -22,10 +22,6 @@ const IMAGE = flagPinkImg;
 
 export default class ImageOverlayWithURL extends Component {
 
-  static propTypes = {
-    provider: MapView.ProviderPropType,
-  };
-
   constructor(props) {
     super(props);
 

@@ -54,10 +54,6 @@ class IndoorMap extends React.Component {
   }
 }
 
-IndoorMap.propTypes = {
-  provider: MapView.ProviderPropType,
-};
-
 const styles = StyleSheet.create({
   container: {
     ...StyleSheet.absoluteFillObject,

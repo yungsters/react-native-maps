@@ -6,7 +6,7 @@ import {
   Dimensions,
   TouchableOpacity,
 } from 'react-native';
-import MapView, { ProviderPropType } from 'react-native-maps';
+import MapView from 'react-native-maps';
 import MyLocationMapMarker from './MyLocationMapMarker';
 
 const { width, height } = Dimensions.get('window');
@@ -91,10 +91,6 @@ class BugMarkerWontUpdate extends React.Component {
     );
   }
 }
-
-BugMarkerWontUpdate.propTypes = {
-  provider: ProviderPropType,
-};
 
 const styles = StyleSheet.create({
   container: {
